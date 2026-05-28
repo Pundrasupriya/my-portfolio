@@ -1,0 +1,7 @@
+[build]
+command = "cd frontend && npm install && npm run build"
+functions = "backend"
+publish = "frontend/build"
+
+[env]
+  REACT_APP_API_URL = "https://your-api-url.vercel.app/api"

@@ -1,0 +1,17 @@
+{
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "env": {
+    "MONGODB_URI": {
+      "description": "MongoDB connection string",
+      "required": true
+    },
+    "CORS_ORIGIN": {
+      "description": "Frontend URL for CORS",
+      "value": "https://<your-frontend-url>.herokuapp.com"
+    }
+  }
+}
